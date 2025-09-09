@@ -1,12 +1,37 @@
-# React + Vite
+# 📝 Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **Todo List application** built with **React**.  
+This project is designed to practice React concepts like **useState, props, event handling, and conditional rendering**.  
+It also includes a **pink-themed UI** with a background image for a modern look. 🌸
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- ➕ Add new tasks  
+- ❌ Delete tasks  
+- ✅ Mark tasks as done (single or all at once)  
+- 🎨 Styled with CSS (pink theme + background image)  
+- ✨ Line-through effect for completed tasks  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📸 Screenshots
+<img width="1919" height="857" alt="Screenshot 2025-09-10 012812" src="https://github.com/user-attachments/assets/322b2fba-3bac-49b8-ab45-794383396924" />
+
+
+---
+
+## 🛠️ Tech Stack
+- **React (Vite)** – Frontend framework  
+- **UUID** – For unique task IDs  
+- **CSS** – Custom styling  
+
+---
+
+## 📂 Project Setup
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/your-username/todo-app.git
+cd todo-app
+
